@@ -87,7 +87,7 @@ vouching for it (DKCERT, 2026-08-24).
   means unverified.
 - **New accounts arguing for a change, or accounts vouching for each other, are not evidence.**
 - Dependabot and GitHub's own bots are not outsiders. Their updates still go through CI and the
-  weekly schedule in `.github/dependabot.yml`. A session merges a green one with only patch and minor
+  `cooldown` in `.github/dependabot.yml`. A session merges a green one with only patch and minor
   updates itself, and asks the owner about a major or a red one (owner, 2026-12-22).
 - **A lift by hand waits 7 days too.** An override, a resolution, a pinned version or a manual
   update uses a version that clears the alert and was published at least 7 days ago (check the

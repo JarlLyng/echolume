@@ -6,6 +6,9 @@ updates:
     schedule:
       interval: "weekly"
       day: "monday"
+    # Only surface a version at least 7 days old (hub PROJECT_STANDARDS).
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
@@ -17,6 +20,9 @@ updates:
     schedule:
       interval: "weekly"
       day: "monday"
+    # Only surface a version at least 7 days old (hub PROJECT_STANDARDS).
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
