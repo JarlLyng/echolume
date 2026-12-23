@@ -1,0 +1,110 @@
+/* IAMJARL identity for Echolume: generated, do not edit */
+/* design system v1.43.0. Dark only: this sheet holds the site in that mode whatever the visitor's setting. */
+/* Display face: Outfit (OFL-1.1). Self-host it; see design.md. */
+
+:root {
+  color-scheme: dark;
+  --ij-color-bg-app: #000000;
+  --ij-color-bg-card: #121215;
+  --ij-color-surface-default: #121215;
+  --ij-color-text-primary: #F5F5F7;
+  --ij-color-text-secondary: #C4C4C6;
+  --ij-color-text-tertiary: #ACACAD;
+  --ij-color-accent: #D0FF00;
+  --ij-color-accent-rgb: 208, 255, 0;
+  --ij-color-on-accent: #000000;
+  --ij-color-accent-text: #D0FF00;
+  --ij-color-accent-family: #D0FF00;
+  --ij-color-accent-family-rgb: 208, 255, 0;
+  --ij-font-display: 'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --ij-color-primary-rgb: 208, 255, 0; /* deprecated, use color-mix() */
+    --ij-gradient-primary: linear-gradient(135deg, #D0FF00, #5DE0A6, #37B6E9); /* text-safe: black */
+    --ij-gradient-brand: linear-gradient(135deg, #A435D2, #D0FF00); /* decorative only, no text colour clears AA */
+    --ij-color-primary: #D0FF00;
+    --ij-color-on-primary: #000000;
+    --ij-color-primary-hover: #B8E000;
+    --ij-color-primary-pressed: #A0C400;
+    --ij-color-primary-subtle: rgba(208, 255, 0, 0.15);
+    --ij-color-text-primary: #FFFFFF;
+    --ij-color-text-secondary: rgba(255, 255, 255, 0.75);
+    --ij-color-text-tertiary: rgba(255, 255, 255, 0.60);
+    --ij-color-text-disabled: rgba(255, 255, 255, 0.35);
+    --ij-color-text-inverse: #000000;
+    --ij-color-bg-app: #000000;
+    --ij-color-bg-muted: rgba(255, 255, 255, 0.05);
+    --ij-color-bg-card: rgba(255, 255, 255, 0.05);
+    --ij-color-bg-disabled: rgba(255, 255, 255, 0.07);
+    --ij-color-surface-default: #000000;
+    --ij-color-surface-raised: rgba(255, 255, 255, 0.03);
+    --ij-color-surface-overlay: #1C1C1E;
+    --ij-color-border-subtle: rgba(255, 255, 255, 0.12);
+    --ij-color-border-default: rgba(255, 255, 255, 0.18);
+    --ij-color-state-success: #4CAF50;
+    --ij-color-state-warning: #FF6B35;
+    --ij-color-state-error: #FF453A;
+    --ij-color-category-blue: #335189;
+    --ij-color-category-teal: #036056;
+    --ij-color-category-amber: #6B4D01;
+    --ij-color-category-rose: #7F3848;
+    --ij-color-bg-app: #000000;
+    --ij-color-bg-card: #121215;
+    --ij-color-surface-default: #121215;
+    --ij-color-text-primary: #F5F5F7;
+    --ij-color-text-secondary: #C4C4C6;
+    --ij-color-text-tertiary: #ACACAD;
+    --ij-color-accent: #D0FF00;
+    --ij-color-accent-rgb: 208, 255, 0;
+    --ij-color-on-accent: #000000;
+    --ij-color-accent-text: #D0FF00;
+    --ij-color-accent-family: #D0FF00;
+    --ij-color-accent-family-rgb: 208, 255, 0;
+  }
+}
+
+.light {
+  --ij-color-primary-rgb: 208, 255, 0; /* deprecated, use color-mix() */
+  --ij-gradient-primary: linear-gradient(135deg, #D0FF00, #5DE0A6, #37B6E9); /* text-safe: black */
+  --ij-gradient-brand: linear-gradient(135deg, #A435D2, #D0FF00); /* decorative only, no text colour clears AA */
+  --ij-color-primary: #D0FF00;
+  --ij-color-on-primary: #000000;
+  --ij-color-primary-hover: #B8E000;
+  --ij-color-primary-pressed: #A0C400;
+  --ij-color-primary-subtle: rgba(208, 255, 0, 0.15);
+  --ij-color-text-primary: #FFFFFF;
+  --ij-color-text-secondary: rgba(255, 255, 255, 0.75);
+  --ij-color-text-tertiary: rgba(255, 255, 255, 0.60);
+  --ij-color-text-disabled: rgba(255, 255, 255, 0.35);
+  --ij-color-text-inverse: #000000;
+  --ij-color-bg-app: #000000;
+  --ij-color-bg-muted: rgba(255, 255, 255, 0.05);
+  --ij-color-bg-card: rgba(255, 255, 255, 0.05);
+  --ij-color-bg-disabled: rgba(255, 255, 255, 0.07);
+  --ij-color-surface-default: #000000;
+  --ij-color-surface-raised: rgba(255, 255, 255, 0.03);
+  --ij-color-surface-overlay: #1C1C1E;
+  --ij-color-border-subtle: rgba(255, 255, 255, 0.12);
+  --ij-color-border-default: rgba(255, 255, 255, 0.18);
+  --ij-color-state-success: #4CAF50;
+  --ij-color-state-warning: #FF6B35;
+  --ij-color-state-error: #FF453A;
+  --ij-color-category-blue: #335189;
+  --ij-color-category-teal: #036056;
+  --ij-color-category-amber: #6B4D01;
+  --ij-color-category-rose: #7F3848;
+  --ij-color-bg-app: #000000;
+  --ij-color-bg-card: #121215;
+  --ij-color-surface-default: #121215;
+  --ij-color-text-primary: #F5F5F7;
+  --ij-color-text-secondary: #C4C4C6;
+  --ij-color-text-tertiary: #ACACAD;
+  --ij-color-accent: #D0FF00;
+  --ij-color-accent-rgb: 208, 255, 0;
+  --ij-color-on-accent: #000000;
+  --ij-color-accent-text: #D0FF00;
+  --ij-color-accent-family: #D0FF00;
+  --ij-color-accent-family-rgb: 208, 255, 0;
+}

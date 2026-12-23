@@ -1,4 +1,4 @@
-/* IAMJARL Design Tokens v1.32.2: generated, do not edit */
+/* IAMJARL Design Tokens v1.43.0: generated, do not edit */
 
 :root {
   /* Spacing */
@@ -151,11 +151,16 @@
   --ij-color-bg-disabled: rgba(0, 0, 0, 0.06);
   --ij-color-surface-default: #FFFFFF;
   --ij-color-surface-raised: rgba(0, 0, 0, 0.02);
+  --ij-color-surface-overlay: #FFFFFF;
   --ij-color-border-subtle: rgba(0, 0, 0, 0.10);
   --ij-color-border-default: rgba(0, 0, 0, 0.16);
   --ij-color-state-success: #2E7D32;
   --ij-color-state-warning: #C2410C;
   --ij-color-state-error: #D70015;
+  --ij-color-category-blue: #AFCBFF;
+  --ij-color-category-teal: #7FDFCF;
+  --ij-color-category-amber: #EAC582;
+  --ij-color-category-rose: #FFB2BF;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -179,11 +184,16 @@
     --ij-color-bg-disabled: rgba(255, 255, 255, 0.07);
     --ij-color-surface-default: #000000;
     --ij-color-surface-raised: rgba(255, 255, 255, 0.03);
+    --ij-color-surface-overlay: #1C1C1E;
     --ij-color-border-subtle: rgba(255, 255, 255, 0.12);
     --ij-color-border-default: rgba(255, 255, 255, 0.18);
     --ij-color-state-success: #4CAF50;
     --ij-color-state-warning: #FF6B35;
     --ij-color-state-error: #FF453A;
+    --ij-color-category-blue: #335189;
+    --ij-color-category-teal: #036056;
+    --ij-color-category-amber: #6B4D01;
+    --ij-color-category-rose: #7F3848;
   }
 }
 
@@ -208,11 +218,16 @@
   --ij-color-bg-disabled: rgba(0, 0, 0, 0.06);
   --ij-color-surface-default: #FFFFFF;
   --ij-color-surface-raised: rgba(0, 0, 0, 0.02);
+  --ij-color-surface-overlay: #FFFFFF;
   --ij-color-border-subtle: rgba(0, 0, 0, 0.10);
   --ij-color-border-default: rgba(0, 0, 0, 0.16);
   --ij-color-state-success: #2E7D32;
   --ij-color-state-warning: #C2410C;
   --ij-color-state-error: #D70015;
+  --ij-color-category-blue: #AFCBFF;
+  --ij-color-category-teal: #7FDFCF;
+  --ij-color-category-amber: #EAC582;
+  --ij-color-category-rose: #FFB2BF;
 }
 
 .dark {
@@ -235,9 +250,14 @@
   --ij-color-bg-disabled: rgba(255, 255, 255, 0.07);
   --ij-color-surface-default: #000000;
   --ij-color-surface-raised: rgba(255, 255, 255, 0.03);
+  --ij-color-surface-overlay: #1C1C1E;
   --ij-color-border-subtle: rgba(255, 255, 255, 0.12);
   --ij-color-border-default: rgba(255, 255, 255, 0.18);
   --ij-color-state-success: #4CAF50;
   --ij-color-state-warning: #FF6B35;
   --ij-color-state-error: #FF453A;
+  --ij-color-category-blue: #335189;
+  --ij-color-category-teal: #036056;
+  --ij-color-category-amber: #6B4D01;
+  --ij-color-category-rose: #7F3848;
 }
