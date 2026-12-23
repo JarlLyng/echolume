@@ -43,3 +43,6 @@ CLAUDE.local.md
 .aider*
 .mcp.json
 .github/copilot-instructions.md
+
+# Text handed in to the private hub (not public, kept out of git until fetched)
+to-hub/
