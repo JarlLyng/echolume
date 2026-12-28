@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/JarlLyng/iamjarl-design",
       "state" : {
-        "revision" : "28904bc9d1ef2afa191f9e255f53d9e532216d29",
-        "version" : "1.35.1"
+        "revision" : "cc1d356b845fa410e691ae6350450d17a20e0a88",
+        "version" : "1.41.0"
       }
     }
   ],
