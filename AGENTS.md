@@ -1,8 +1,10 @@
 # AGENTS.md — Echolume
 
 Quick-start context for developers and AI assistants. Architecture, milestones, and
-development conventions live in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md); the feature
-list lives in [`README.md`](README.md) — do not invent features beyond those two sources.
+development conventions live in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md); how to build,
+test and ship (the Metal toolchain, CI, entitlements, driving the app with audio, the release
+path) lives in [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md); the feature list lives in
+[`README.md`](README.md) — do not invent features beyond those sources.
 
 **Working for the owner?** Read `OWNER_RULES.md` in the private [iamjarl-strategy](https://github.com/JarlLyng/iamjarl-strategy) hub first (on the
 owner's Mac: `../iamjarl-strategy/`). It says how: answer in Danish, one recommendation, who merges, what
