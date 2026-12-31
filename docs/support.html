@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Support &amp; FAQ — Echolume</title>
+  <title>Support &amp; FAQ · Echolume</title>
   <meta name="description" content="Get help with Echolume. Troubleshooting guides, FAQs, contact information, and documentation for audio, MIDI, and OSC setup.">
   <link rel="canonical" href="https://echolume.iamjarl.com/support.html">
-  <meta property="og:title" content="Support &amp; FAQ — Echolume">
+  <meta property="og:title" content="Support &amp; FAQ · Echolume">
   <meta property="og:description" content="Get help with Echolume. FAQs, troubleshooting, and contact details.">
   <meta property="og:url" content="https://echolume.iamjarl.com/support.html">
   <meta property="og:type" content="website">
@@ -16,7 +16,7 @@
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:alt" content="Echolume: live audio-reactive visuals for macOS. $19.99 once on the Mac App Store.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#23ACC7">
+  <meta name="theme-color" content="#000000">
 
   <!-- BreadcrumbList Schema -->
   <script type="application/ld+json">
@@ -41,15 +41,15 @@
         "name": "Why does Echolume need microphone permission?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "On macOS, access to all audio inputs (including external audio interfaces, USB soundcards, and microphones) is categorized under 'Microphone' permissions. Echolume only reads inputs locally for transient and frequency analysis. It never stores, records, or transmits audio data."
+          "text": "On macOS, access to all audio inputs (including external audio interfaces, USB soundcards, and microphones) is categorized under \"Microphone\" permissions in Privacy & Security. Echolume reads inputs locally for real-time mathematical analysis (FFT and peak levels). It never stores, records, or transmits audio data anywhere. Visuals run 100% locally."
         }
       },
       {
         "@type": "Question",
-        "name": "Can I capture system audio (e.g. Spotify) directly?",
+        "name": "Can I capture system audio (e.g., Spotify, Chrome) directly?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Not directly. Echolume reads audio inputs only, so it cannot listen to your Mac's output on its own. That is Echolume's own limitation rather than a blanket macOS restriction, since other tools such as OBS can capture desktop audio natively on macOS 13 and later. To feed system audio into Echolume, route your output through a virtual loopback device such as BlackHole 2ch and select that device as the input in Echolume. If the sound comes from a supported DAW, the bundled AUv3 plugin sends the analysis straight to Echolume once you enable OSC input, with no loopback driver needed."
+          "text": "Not directly. Echolume reads audio inputs only, so it cannot listen to your Mac's output on its own. That is Echolume's own limitation rather than a blanket macOS restriction, since other tools such as OBS can capture desktop audio natively on macOS 13 and later. To feed system audio into Echolume, download a virtual loopback device like BlackHole 2ch, route your system output to it, and set Echolume's input device to BlackHole. If the sound comes from a supported DAW, the bundled AUv3 plugin does the same job once you enable OSC input, with no loopback driver needed. See the How it works guide for setup details."
         }
       },
       {
@@ -57,15 +57,15 @@
         "name": "How do I register the bundled AUv3 DAW plugin?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The EcholumeAudioTap AUv3 plugin is bundled directly inside Echolume.app. Launching the main Echolume application once registers the plugin globally on macOS. If your DAW doesn't see it, restart your DAW to trigger an Audio Unit scan."
+          "text": "The EcholumeAudioTap AUv3 plugin is embedded inside the main Echolume.app. Launching the main Echolume application once registers the plugin globally on macOS. If your DAW (Ableton, Logic) does not display it, try restarting the host DAW to trigger a fresh Audio Unit plug-in cache scan."
         }
       },
       {
         "@type": "Question",
-        "name": "My DAW plugin is active but Echolume doesn't react?",
+        "name": "The DAW plugin is active but Echolume visuals aren't moving",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Verify that 'OSC Input' is enabled in Echolume's Setup panel under the OSC section. EcholumeAudioTap streams analytical frames over local UDP socket loops on port 9000. Ensure no third-party firewalls are blocking internal port 9000 packets."
+          "text": "Make sure you have enabled OSC Input in Echolume's Setup. Open Setup, scroll to the OSC panel, and toggle OSC to enabled on port 9000. If it still does not react, verify that you do not have another application blocking UDP port 9000, and check that your macOS local firewall allows local loopback traffic."
         }
       },
       {
@@ -73,7 +73,15 @@
         "name": "Does Echolume support MIDI controller mapping?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, Echolume supports MIDI Learn. Open the MIDI section in Input & Output configuration, toggle 'MIDI Learn', select a knob, and move a hardware fader/knob to bind them. You can also bind MIDI notes to triggers like Randomize or Panic Reset."
+          "text": "Yes. Open the MIDI section in the Control panel and turn on MIDI Learn. Click a visual knob in Setup to arm it, then adjust a physical knob/slider on your MIDI controller. Echolume will detect the CC value and bind it. You can also map MIDI notes to triggers like Randomize, Panic Reset, Next Theme, and Previous Theme."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which macOS version is required?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Echolume requires macOS 14 (Sonoma) or later to support SwiftUI overlays, Metal rendering shaders, and the sandboxed AUv3 bundle system."
         }
       }
     ]
@@ -85,17 +93,17 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <!-- IAMJARL design system, every file from one tag (v1.32.2), served from this site. A bump is a new folder under /assets and new hashes, never a file edited in place. -->
-  <link rel="stylesheet" href="/assets/iamjarl-design@v1.32.2/dist/css/tokens.css"
-        integrity="sha384-9lJHZwtAucHp0sjwYeN9LJlcbHLt4v2IB8pvsRfHmfPLq5xyrHSxNu4rr5VlSYa0">
-  <link rel="stylesheet" href="/assets/iamjarl-design@v1.32.2/dist/fonts/outfit.css"
-        integrity="sha384-404NF9zb50LS+B7nEo1DBYF0XBkRNtl/gG2mgInE2CqxB94O9PANVWVx6I35dcde">
-  <link rel="stylesheet" href="/assets/iamjarl-design@v1.32.2/dist/identity/echolume.css"
-        integrity="sha384-xI6ZB9oFXy4tvKfLLgjQbnnYUKLv2QAgQqBHDK9T2WpSJvmzlFGIc5F432coGJIU">
-  <script type="module" src="/assets/iamjarl-design@v1.32.2/dist/components/ij-nav.js"
-          integrity="sha384-nrRZUeV8FYi85YK32IWY8rositsZBa8xKGXomSkUW6u6zVb4LtLrjZXnk/gW4ynA"></script>
-  <script type="module" src="/assets/iamjarl-design@v1.32.2/dist/components/ij-footer.js"
-          integrity="sha384-6TdQwQMSo5TDOVxKOW/MPZ9VXnzKCERPQn73ne/a+vUcp3WN98L9RFHfu+7jT5M2"></script>
+  <!-- IAMJARL design system, every file from one tag (v1.43.0), served from this site. A bump is a new folder under /assets and new hashes, never a file edited in place. -->
+  <link rel="stylesheet" href="/assets/iamjarl-design@v1.43.0/dist/css/tokens.css"
+        integrity="sha384-HQYViwLQWano/H1HhnCamQyher+IvAXiQc9zuX5v/xyzuh68m0LjvqXAnrTqchkt">
+  <link rel="stylesheet" href="/assets/iamjarl-design@v1.43.0/dist/fonts/outfit.css"
+        integrity="sha384-N3gkQ/XWFuZzHmGo4rJAHQ+61+wnKNTNoeEeiWmwHrFUVtNDazly9Nkn4/jZMnW/">
+  <link rel="stylesheet" href="/assets/iamjarl-design@v1.43.0/dist/identity/echolume.css"
+        integrity="sha384-E3GfriCx6dYdNFepZuQrzgiGNhF/ZO1AZsaZ4tXJ+rFttHLYF5nFrfuQ2MeAPiEx">
+  <script type="module" src="/assets/iamjarl-design@v1.43.0/dist/components/ij-nav.js"
+          integrity="sha384-p7hbVi7Kymnd6FChF9oKXG/g3VSRw1IhriBynrSsPC34wM76PT1Sg3N3Bb5JhkOB"></script>
+  <script type="module" src="/assets/iamjarl-design@v1.43.0/dist/components/ij-footer.js"
+          integrity="sha384-H9jczYLPDfOKTUFJnk5dVjWrt+ADkbuvctXW+gsiNcU/bp4OXlMk+Q5AXDT2gYAO"></script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -140,7 +148,7 @@
           <dd>Make sure you have enabled <strong>OSC Input</strong> in Echolume's Setup. Open Setup, scroll to the OSC panel, and toggle OSC to enabled on port <strong>9000</strong>. If it still does not react, verify that you do not have another application blocking UDP port 9000, and check that your macOS local firewall allows local loopback traffic.</dd>
 
           <dt>Does Echolume support MIDI controller mapping?</dt>
-          <dd>Yes. Open the <strong>MIDI</strong> section under Input &amp; Output settings and turn on <strong>MIDI Learn</strong>. Click a visual knob in Setup to arm it, then adjust a physical knob/slider on your MIDI controller. Echolume will detect the CC value and bind it. You can also map MIDI notes to triggers like Randomize, Panic Reset, Next Theme, and Previous Theme. Map presets easily to trigger visuals on stage.</dd>
+          <dd>Yes. Open the <strong>MIDI</strong> section in the Control panel and turn on <strong>MIDI Learn</strong>. Click a visual knob in Setup to arm it, then adjust a physical knob/slider on your MIDI controller. Echolume will detect the CC value and bind it. You can also map MIDI notes to triggers like Randomize, Panic Reset, Next Theme, and Previous Theme.</dd>
 
           <dt>Which macOS version is required?</dt>
           <dd>Echolume requires macOS 14 (Sonoma) or later to support SwiftUI overlays, Metal rendering shaders, and the sandboxed AUv3 bundle system.</dd>
